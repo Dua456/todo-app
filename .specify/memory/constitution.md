@@ -1,55 +1,62 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Hackathon II: In-Memory Python Console Todo App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Strictly Spec-Driven Development
+All code must be generated only after completing the specification, plan, and task phases. No manual coding is allowed without proper specifications. Every code change must reference a task ID from the task breakdown.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Python Standard Library Only
+Use only Python standard library modules. No external packages or dependencies are allowed. This ensures portability and simplicity of the application.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. In-Memory Storage
+All data must be stored in memory only, with no persistent storage. Data will be lost when the application terminates. This keeps the implementation simple and focused on core functionality.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Clean CLI Interface
+Provide a clean, intuitive command-line interface with a numbered menu system. The interface should be user-friendly and clearly display available options and current state.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Robust Error Handling
+Implement comprehensive error handling for all user inputs. The application should gracefully handle invalid commands, incorrect parameters, and edge cases without crashing.
 
-### [PRINCIPLE_6_NAME]
+### VI. Test-First Approach
+Write tests before implementing functionality. Verify that code meets acceptance criteria from the task definitions before considering implementation complete.
 
+## Additional Constraints
 
-[PRINCIPLE__DESCRIPTION]
+### Technology Stack
+- Python 3.x
+- Standard library only (no pip packages)
+- Console/terminal interface
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Code Quality
+- Follow Python PEP 8 style guidelines
+- Include meaningful comments referencing task IDs
+- Implement proper separation of concerns
+- Write maintainable, readable code
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Architecture Requirements
+- Object-oriented design with clear class responsibilities
+- In-memory data structures for todo management
+- Command pattern for handling user input
+- Clear separation between business logic and UI
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Feature Implementation Process
+1. Create specification document (spec.md)
+2. Develop implementation plan (plan.md)
+3. Define atomic tasks (tasks.md)
+4. Implement code based on approved tasks
+5. Test functionality against acceptance criteria
+
+### Code Review Requirements
+- Verify all code references a valid task ID
+- Confirm adherence to standard library constraint
+- Validate error handling implementation
+- Ensure compliance with CLI interface design
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other development practices for this project. Any deviations require explicit approval and documentation of an amendment.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All PRs/reviews must verify compliance with spec-driven development principles; Complexity must be justified; Use specification documents for development guidance.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-27 | **Last Amended**: 2025-12-27
